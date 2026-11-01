@@ -1,0 +1,9 @@
+kondisi,kelas,citra,asli,gamma0.5,gamma1.8,regang,ekualisasi,CLAHE
+gelap,berat,teh_042.png,5.18,3.9,8.03,5.5,2.97,2.68
+gelap,ringan,teh_022.png,4.49,3.44,6.82,4.77,0.69,2.39
+terang,berat,teh_043.png,3.2,3.01,3.5,3.38,1.99,1.92
+terang,ringan,teh_023.png,1.21,1.14,1.32,1.34,0.47,0.13
+kontras_rendah,berat,teh_044.png,1.45,1.4,1.53,1.54,1.75,1.39
+kontras_rendah,ringan,teh_024.png,1.22,1.19,1.28,1.29,1.73,0.69
+bayangan,berat,teh_045.png,2.27,1.97,2.83,2.34,1.65,2.53
+bayangan,ringan,teh_025.png,0.61,0.67,0.53,0.51,0.48,0.02

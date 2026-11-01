@@ -1,0 +1,10 @@
+metode,parameter,KB,simpangan_baku
+asli,-,2.27,53.7
+negatif,s=255-r,2.27,53.7
+cerah+50,+50,2.27,53.0
+kontras,"alpha=1.5, beta=-40",2.27,77.9
+regang,persentil 2-98 (47-213),2.34,82.1
+gamma0.5,gamma=0.5,1.97,39.3
+gamma1.8,gamma=1.8,2.83,56.1
+ekualisasi,global,1.65,73.4
+CLAHE,"clip=2.0, tile=8",2.53,46.1
